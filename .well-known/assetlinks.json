@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.abderrahmanemerdoumpixel.twa",
+    "sha256_cert_fingerprints": ["27:65:E8:D0:73:EE:2C:D0:62:6A:5D:F5:A3:41:2F:EF:3D:D0:16:5C:EB:29:C5:64:BC:57:3E:86:01:B1:CC:49"]
+  }
+}]
